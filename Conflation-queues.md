@@ -1,4 +1,4 @@
-### Conflation queues --- protecting high frequency systems during peak loads
+## protecting high frequency systems during peak loads
 
 Peak loads of 10K or 100K messages per second are not unusual in high frequency applications such as trading systems. If the consumer of the messages cannot keep up during such peak loads, input queues run full and the producer is blocked or drops messages in the best case.
 
